@@ -1,5 +1,5 @@
 #API REST
-Toutes les requêtes REST de ce projet sont des `GET`. En effet, l'idée étant d'avoir une interface de statistique sur un jeu il n'est pas nécessaire d'utiliser les autres type de requêtes (qui pourraient compromettre l'intégrité de la base de données et la justesse du jeu). 
+Toutes les requêtes REST de ce projet sont des `GET`. En effet, l'idée étant d'avoir une interface de statistique sur un jeu, il n'est pas nécessaire d'utiliser les autres type de requêtes (qui pourraient compromettre l'intégrité de la base de données et la justesse du jeu). 
 
 * Pour les parties :
     * `'/games' `: Récupère l'ensemble des parties
