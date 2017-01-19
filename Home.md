@@ -15,4 +15,6 @@ Plusieurs exemples d'utilisation :
 
 `curl <adresseIPDuServeur>/games/4sanLZ8Hd7owz9Jvt/winner` (localhost:3000 si l'application n'est pas en production)
 
-```[{"_id":"qcgpqR85BGMpeBL5X","createdAt":"2017-01-19T18:50:42.768Z","services":{"password":{"bcrypt":"a0$ggIK90gGzMGKlNfu6.mZXO/5gOqU47usHMYQ0kwR7dEiTcd7pQHbK"},"resume":{"loginTokens":[{"when":"2017-01-19T18:51:51.372Z","hashedToken":"DJE60VC4OSl2BO2O9ITf6WPY/C+4GrTJ+uYuVX+fwM4="}]}},"username":"MisterChti","emails":[{"address":"mattdu77@live.fr","verified":false}]}]```
+```json
+[{"_id":"qcgpqR85BGMpeBL5X","createdAt":"2017-01-19T18:50:42.768Z","services":{"password":{"bcrypt":"a0$ggIK90gGzMGKlNfu6.mZXO/5gOqU47usHMYQ0kwR7dEiTcd7pQHbK"},"resume":{"loginTokens":[{"when":"2017-01-19T18:51:51.372Z","hashedToken":"DJE60VC4OSl2BO2O9ITf6WPY/C+4GrTJ+uYuVX+fwM4="}]}},"username":"MisterChti","emails":[{"address":"mattdu77@live.fr","verified":false}]}]
+```
